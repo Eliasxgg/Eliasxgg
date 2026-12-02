@@ -1,26 +1,38 @@
 # Elías García
 
-**Datos y BI · Infraestructura · Soporte IT**
+**Datos comprensibles para decidir. Soporte IT para apoyar la operación.**
 
-Soy egresado de Ingeniería en Sistemas Computacionales de la Universidad Evangélica de El Salvador, en San Salvador. Busco mi primera oportunidad profesional y me interesa conectar las necesidades de un negocio con sus datos y los servicios que utiliza.
+Puedo apoyar a un equipo a preparar información, interpretar indicadores y atender necesidades de soporte técnico. Mi perfil combina práctica académica en datos e infraestructura con una pasantía de soporte en la PDDH y voluntariado técnico.
 
-En mi formación he aplicado SQL, Power BI y entornos con Docker. Mi experiencia práctica incluye una pasantía de soporte técnico en la PDDH y voluntariado de apoyo técnico en el Colegio Joyas de Cerén.
+Soy egresado de Ingeniería en Sistemas Computacionales de la Universidad Evangélica de El Salvador. Me incorporo desde un nivel inicial y presento ejemplos concretos para que puedas valorar mi aporte.
 
-## Proyectos académicos
+[Recorrer mi portafolio](https://portafolio-elias-garcia.vercel.app/) · [Perfil de LinkedIn](https://www.linkedin.com/in/elias-garcia-sv/)
 
-| Caso | Qué puedes revisar |
-|---|---|
-| [Abandono de compra · BI](https://github.com/Eliasxgg/caso-bi-ecommerce) | Preguntas de negocio, Power Query, DAX, modelo PostgreSQL y recomendaciones basadas en datos simulados |
-| [OceanPrint3D · Infraestructura](https://github.com/Eliasxgg/caso-ecommerce-3d) | Organización de una tienda WordPress/WooCommerce en una VPS Ubuntu, Docker e integración de servicios |
-| [Asistente documental · RAG y soporte](https://github.com/Eliasxgg/caso-asistente-rag) | Consulta de políticas con fuentes, Ollama local y registro de solicitudes en FreeITSM |
-| [QUANTY · Inventario y ventas](https://github.com/Eliasxgg/caso-inventario-ventas) | Tablas y relaciones MySQL, entradas, ventas FIFO y requisitos de reportes para pequeños negocios |
-| [Asistente académico](https://github.com/Eliasxgg/caso-asistente-academico) | Clasificación de preguntas con TensorFlow/Keras y consulta de información ficticia en SQL Server |
-| [DigitalVision · Asistencia visual](https://github.com/Eliasxgg/caso-asistencia-visual) | Integración de videollamadas Agora y salas con Firebase |
+## En qué puedo apoyar
 
-## Conocimientos que estoy reforzando
+| Necesidad del equipo | Tareas en las que puedo colaborar | Respaldo |
+|---|---|---|
+| Entender qué muestran los datos | Preparar datos, relacionar tablas y presentar indicadores para responder preguntas de negocio | Caso de BI con Power Query, DAX, Power BI y PostgreSQL |
+| Organizar y revisar servicios | Apoyar configuración, transferencia de archivos y revisión de recursos en entornos Ubuntu y Docker Compose | Práctica académica guiada en VPS y OceanPrint3D |
+| Atender necesidades de soporte | Colaborar en mantenimiento, diagnóstico básico y configuración de equipos y software | Pasantía PDDH y voluntariado en Colegio Joyas de Cerén |
 
-- **Datos y BI:** SQL y modelado relacional básico, PostgreSQL/MySQL, limpieza y transformación en Power Query, medidas DAX y dashboards.
-- **Infraestructura:** práctica básica con Ubuntu, VPS, Docker Compose, YAML, redes y volúmenes.
-- **Soporte IT:** diagnóstico básico, revisión funcional y comprensión de la relación entre usuarios, aplicaciones y servicios.
+## Casos que permiten revisar ese enfoque
 
-Los proyectos son universitarios y grupales. Cada caso explica mi participación, lo que aprendí, las pruebas disponibles y el apoyo de IA. La implementación completa permanece privada; los repositorios públicos permiten revisar el problema, la arquitectura y las evidencias sin credenciales. Las demostraciones utilizan datos de laboratorio.
+| Caso académico | Necesidad que explora | Qué puedes comprobar |
+|---|---|---|
+| [Abandono de compra · BI](https://github.com/Eliasxgg/caso-bi-ecommerce) | Entender dónde se interrumpe una compra y cómo se relacionan subtotal, envío y conversión | Preguntas de negocio, preparación de datos, indicadores y recomendaciones evaluables con datos simulados |
+| [OceanPrint3D · Infraestructura](https://github.com/Eliasxgg/caso-ecommerce-3d) | Reunir catálogo, cotizaciones y pedidos y comprender los servicios que sostienen una tienda | Recorrido de compra, arquitectura histórica y local, Ubuntu y Docker Compose |
+| [Asistente documental · RAG y soporte](https://github.com/Eliasxgg/caso-asistente-rag) | Consultar políticas con fuentes y canalizar solicitudes que necesitan revisión humana | Consulta documental, inferencia local con Ollama y flujo de tickets en FreeITSM |
+| [QUANTY · Inventario y ventas](https://github.com/Eliasxgg/caso-inventario-ventas) | Relacionar existencias, entradas y ventas para consultar la operación | Relaciones MySQL, flujo FIFO y requisitos de reportes de un prototipo |
+| [Asistente académico](https://github.com/Eliasxgg/caso-asistente-academico) | Consultar horarios y materias a partir de preguntas escritas | Clasificación de intenciones y consultas a SQL Server con datos ficticios |
+| [DigitalVision · Asistencia visual](https://github.com/Eliasxgg/caso-asistencia-visual) | Conectar a quien necesita apoyo visual con un voluntario | Prototipo de salas y videollamadas con Agora y Firebase |
+
+## Base técnica
+
+- **Datos y BI:** SQL y modelado relacional básico, preparación en Power Query, medidas DAX y dashboards; PostgreSQL, MySQL y SQL Server según el caso.
+- **Infraestructura:** práctica básica con Ubuntu, VPS, SSH, Docker Compose, YAML, redes y volúmenes; laboratorios de servidores y virtualización.
+- **Soporte IT:** mantenimiento preventivo, diagnóstico básico, configuración de Windows y software y revisión funcional de aplicaciones.
+
+Los proyectos son universitarios y grupales, con asistencia de IA documentada. Cada caso distingue mi participación, aprendizajes y evidencias. Las demostraciones utilizan datos de laboratorio: no son resultados comerciales ni acreditan experiencia avanzada. Las implementaciones completas permanecen privadas.
+
+Si tu equipo necesita apoyo inicial en datos, infraestructura o soporte IT, puedes revisar los casos y [contactarme desde el portafolio](https://portafolio-elias-garcia.vercel.app/#contacto).
