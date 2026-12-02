@@ -27,11 +27,20 @@ Soy egresado de Ingeniería en Sistemas Computacionales de la Universidad Evang�
 | [Asistente académico](https://github.com/Eliasxgg/caso-asistente-academico) | Consultar horarios y materias a partir de preguntas escritas | Clasificación de intenciones y consultas a SQL Server con datos ficticios |
 | [DigitalVision · Asistencia visual](https://github.com/Eliasxgg/caso-asistencia-visual) | Conectar a quien necesita apoyo visual con un voluntario | Prototipo de salas y videollamadas con Agora y Firebase |
 
-## Base técnica
+## Herramientas aplicadas a una tarea
 
-- **Datos y BI:** SQL y modelado relacional básico, preparación en Power Query, medidas DAX y dashboards; PostgreSQL, MySQL y SQL Server según el caso.
-- **Infraestructura:** práctica básica con Ubuntu, VPS, SSH, Docker Compose, YAML, redes y volúmenes; laboratorios de servidores y virtualización.
-- **Soporte IT:** mantenimiento preventivo, diagnóstico básico, configuración de Windows y software y revisión funcional de aplicaciones.
+| Base que puedo aportar | Para qué sirve al equipo | Dónde la practiqué |
+|---|---|---|
+| SQL básico, tablas y relaciones | Consultar, filtrar y relacionar registros para preparar un reporte | PostgreSQL en BI; MySQL en QUANTY; SQL Server en el asistente académico, con implementación asistida según el caso |
+| Power Query y CSV | Preparar tipos, fechas e importes antes de comparar datos | Caso BI: transformaciones y fuentes documentadas |
+| DAX y Power BI | Definir indicadores y mostrar qué etapa o segmento conviene investigar | Dos informes de abandono, conversión y recuperación con datos simulados |
+| Ubuntu y SSH | Acceder al entorno, transferir archivos y revisar CPU, RAM y disco | Práctica académica guiada en VPS |
+| Docker Compose y YAML | Comprender servicios, redes y volúmenes y revisar su configuración | OceanPrint3D y otros laboratorios locales |
+| Windows y soporte | Preparar equipos y software y colaborar en diagnóstico y mantenimiento | Pasantía PDDH y voluntariado técnico |
+| Windows Server y redes | Comprender usuarios, dominio, DNS/DHCP y conectividad en pruebas | Laboratorios académicos; nivel básico |
+| Revisión de aplicaciones | Traducir una necesidad a un recorrido y comprobar respuestas o estados | Tienda, RAG/FreeITSM y prototipos académicos |
+
+Mi nivel es inicial. Estas evidencias permiten valorar tareas concretas en las que puedo colaborar; la autonomía depende de la tarea y de la supervisión disponible.
 
 Los proyectos son universitarios y grupales, con asistencia de IA documentada. Cada caso distingue mi participación, aprendizajes y evidencias. Las demostraciones utilizan datos de laboratorio: no son resultados comerciales ni acreditan experiencia avanzada. Las implementaciones completas permanecen privadas.
 
